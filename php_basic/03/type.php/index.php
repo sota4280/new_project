@@ -1,8 +1,8 @@
 <?php
 
-echo 'A こんにちは =  string';
-echo 'B true =  boolean';
-echo 'C 14 =  integer';
-echo 'D 9.34 =  float';
-echo 'E 1.0E-18 =  float';
-echo 'F 0 =  null';
+echo '<div>A こんにちは =  string </div> ';
+echo '<div>B true =  boolean</div>';
+echo '<div> C 14 =  integer</div>';
+echo '<div>D 9.34 =  float</div>';
+echo '<div>E 1.0E-18 =  float</div>';
+echo '<div>F 0 =  null</div>';
